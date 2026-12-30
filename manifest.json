@@ -1,0 +1,18 @@
+{
+  "name": "NextStep — Career Guidance & Information Portal",
+  "short_name": "NextStep",
+  "description": "Career Guidance and Information Portal for AIET Moodbidri — Aptitude Tests, Certification Courses, Scholarship Alerts, and Placement Drives.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
